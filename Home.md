@@ -13,7 +13,7 @@ V 2. Student manual grade sheet input
 2. Company Query for Students
 3. Company Send message to student
 
-**Documentation:**
+**Code Documentation:**
 
 methods.py - handle building dynamic webpages according to database. 
 
